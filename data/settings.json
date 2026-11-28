@@ -16,24 +16,5 @@
     "instagram": "",
     "facebook": "",
     "whatsapp": ""
-  },
-  "payments": {
-    "cod": true,
-    "bankTransfer": false,
-    "card": false
-  },
-  "welcomeCode": {
-    "code": "WELCOME10",
-    "percent": 10,
-    "active": false
-  },
-  "provinces": [
-    "Punjab",
-    "Sindh",
-    "Khyber Pakhtunkhwa",
-    "Balochistan",
-    "Islamabad Capital Territory",
-    "Azad Jammu & Kashmir",
-    "Gilgit-Baltistan"
-  ]
+  }
 }
