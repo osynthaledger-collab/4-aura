@@ -1,0 +1,39 @@
+{
+  "brand": "Aura",
+  "announcements": [
+    "Free Shipping on Orders Above Rs. 3000",
+    "Welcome to 4 AURA COSMATICE",
+    "Get 10% OFF on Your First Order"
+  ],
+  "freeShippingThreshold": 3000,
+  "shippingFee": 250,
+  "contact": {
+    "email": "",
+    "phone": "",
+    "whatsapp": ""
+  },
+  "social": {
+    "instagram": "",
+    "facebook": "",
+    "whatsapp": ""
+  },
+  "payments": {
+    "cod": true,
+    "bankTransfer": false,
+    "card": false
+  },
+  "welcomeCode": {
+    "code": "WELCOME10",
+    "percent": 10,
+    "active": false
+  },
+  "provinces": [
+    "Punjab",
+    "Sindh",
+    "Khyber Pakhtunkhwa",
+    "Balochistan",
+    "Islamabad Capital Territory",
+    "Azad Jammu & Kashmir",
+    "Gilgit-Baltistan"
+  ]
+}

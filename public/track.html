@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Track Your Order | 4 AURA COSMATICE</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/css/main.css">
+</head>
+<body>
+<main class="wrap">
+  <div class="page-h"><h1>Track your order</h1><p>Enter your order number and the phone number or email you used at checkout.</p></div>
+  <div style="max-width:560px;padding-bottom:60px">
+    <form id="f" class="box" style="padding:20px;background:#fff;border:1px solid var(--line);border-radius:4px" novalidate>
+      <div class="alert err" id="err" role="alert" hidden></div>
+      <div class="fld"><label for="n">Order number</label><input id="n" placeholder="AU10001" autocomplete="off" required></div>
+      <div class="fld"><label for="c">Phone number or email</label><input id="c" autocomplete="tel" required></div>
+      <button class="btn block">Track order</button>
+    </form>
+    <div id="res" aria-live="polite"></div>
+    <p style="margin-top:20px;font-size:.88rem;color:var(--ink-2)">Need help? <a class="link" href="/page?p=contact">Contact support</a></p>
+  </div>
+</main>
+<script src="/js/app.js" defer></script>
+<script src="/js/track.js" defer></script>
+</body>
+</html>

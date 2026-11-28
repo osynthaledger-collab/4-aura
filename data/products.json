@@ -1,0 +1,482 @@
+[
+  {
+    "images": 2,
+    "rating": null,
+    "reviewCount": 0,
+    "sold": 140,
+    "featured": true,
+    "isNew": true,
+    "ingredients": "",
+    "howTo": "",
+    "benefits": [],
+    "skinTypes": [
+      "Normal",
+      "Oily"
+    ],
+    "concerns": [],
+    "specs": {
+      "Size": "30 ml"
+    },
+    "placeholder": true,
+    "slug": "flawless-foundation",
+    "name": "4 AURA Flawless Foundation",
+    "category": "face",
+    "type": "Foundation",
+    "price": 3999,
+    "compare": null,
+    "kind": "bottle",
+    "tone": "#d8b08c",
+    "short": "Buildable-coverage liquid foundation.",
+    "description": "Placeholder description. Replace with the real product copy.",
+    "variants": [
+      {
+        "id": "fl-110",
+        "label": "Ivory 110",
+        "swatch": "#f0d9c3",
+        "stock": 12
+      },
+      {
+        "id": "fl-120",
+        "label": "Beige 120",
+        "swatch": "#e3c3a2",
+        "stock": 8
+      },
+      {
+        "id": "fl-130",
+        "label": "Sand 130",
+        "swatch": "#cfa27c",
+        "stock": 0
+      },
+      {
+        "id": "fl-140",
+        "label": "Honey 140",
+        "swatch": "#b98660",
+        "stock": 5
+      }
+    ]
+  },
+  {
+    "images": 2,
+    "rating": null,
+    "reviewCount": 0,
+    "sold": 90,
+    "featured": true,
+    "isNew": true,
+    "ingredients": "",
+    "howTo": "",
+    "benefits": [],
+    "skinTypes": [],
+    "concerns": [],
+    "specs": {
+      "Pans": "12"
+    },
+    "placeholder": true,
+    "slug": "nude-palette",
+    "name": "4 AURA Nude Eyeshadow Palette",
+    "category": "eyes",
+    "type": "Palette",
+    "price": 4499,
+    "compare": null,
+    "kind": "palette",
+    "tone": "#b98672",
+    "short": "12-pan neutral eyeshadow palette.",
+    "description": "Placeholder description. Replace with the real product copy.",
+    "variants": [
+      {
+        "id": "np-1",
+        "label": "Nude Edit",
+        "swatch": "#c49a84",
+        "stock": 20
+      }
+    ]
+  },
+  {
+    "images": 2,
+    "rating": null,
+    "reviewCount": 0,
+    "sold": 210,
+    "featured": false,
+    "isNew": true,
+    "ingredients": "",
+    "howTo": "",
+    "benefits": [],
+    "skinTypes": [],
+    "concerns": [],
+    "specs": {},
+    "placeholder": true,
+    "slug": "matte-lipstick",
+    "name": "4 AURA Matte Lipstick",
+    "category": "lips",
+    "type": "Lipstick",
+    "price": 2999,
+    "compare": null,
+    "kind": "lipstick",
+    "tone": "#a8505a",
+    "short": "Comfortable matte lip colour.",
+    "description": "Placeholder description. Replace with the real product copy.",
+    "variants": [
+      {
+        "id": "ml-rose",
+        "label": "Rose Petal",
+        "swatch": "#c06c70",
+        "stock": 15
+      },
+      {
+        "id": "ml-brick",
+        "label": "Brick",
+        "swatch": "#9a4a40",
+        "stock": 9
+      },
+      {
+        "id": "ml-nude",
+        "label": "Soft Nude",
+        "swatch": "#c4938a",
+        "stock": 11
+      }
+    ]
+  },
+  {
+    "images": 2,
+    "rating": null,
+    "reviewCount": 0,
+    "sold": 60,
+    "featured": false,
+    "isNew": true,
+    "ingredients": "",
+    "howTo": "",
+    "benefits": [],
+    "skinTypes": [
+      "All skin types"
+    ],
+    "concerns": [
+      "pigmentation",
+      "dry"
+    ],
+    "specs": {
+      "Size": "30 ml"
+    },
+    "placeholder": true,
+    "slug": "glow-serum",
+    "name": "4 AURA Glow Serum",
+    "category": "skincare",
+    "type": "Serum",
+    "price": 4299,
+    "compare": null,
+    "kind": "dropper",
+    "tone": "#d9a95f",
+    "short": "Lightweight daily serum.",
+    "description": "Placeholder description. Replace with the real product copy.",
+    "variants": [
+      {
+        "id": "gs-30",
+        "label": "30 ml",
+        "swatch": null,
+        "stock": 14
+      }
+    ]
+  },
+  {
+    "images": 2,
+    "rating": null,
+    "reviewCount": 0,
+    "sold": 320,
+    "featured": false,
+    "isNew": false,
+    "ingredients": "",
+    "howTo": "",
+    "benefits": [],
+    "skinTypes": [],
+    "concerns": [],
+    "specs": {},
+    "placeholder": true,
+    "slug": "velvet-matte-lipstick",
+    "name": "4 AURA Velvet Matte Lipstick",
+    "category": "lips",
+    "type": "Lipstick",
+    "price": 2399,
+    "compare": 2999,
+    "kind": "lipstick",
+    "tone": "#c4687a",
+    "short": "Velvet-finish matte lipstick.",
+    "description": "Placeholder description. Replace with the real product copy.",
+    "variants": [
+      {
+        "id": "vm-pink",
+        "label": "Berry Pink",
+        "swatch": "#c4687a",
+        "stock": 18
+      },
+      {
+        "id": "vm-red",
+        "label": "Classic Red",
+        "swatch": "#a3262f",
+        "stock": 6
+      }
+    ]
+  },
+  {
+    "images": 2,
+    "rating": null,
+    "reviewCount": 0,
+    "sold": 280,
+    "featured": false,
+    "isNew": false,
+    "ingredients": "",
+    "howTo": "",
+    "benefits": [],
+    "skinTypes": [],
+    "concerns": [],
+    "specs": {
+      "Size": "30 ml"
+    },
+    "placeholder": true,
+    "slug": "long-stay-foundation",
+    "name": "4 AURA Long Stay Foundation",
+    "category": "face",
+    "type": "Foundation",
+    "price": 3745,
+    "compare": 4499,
+    "kind": "bottle",
+    "tone": "#c99f7b",
+    "short": "Long-wear liquid foundation.",
+    "description": "Placeholder description. Replace with the real product copy.",
+    "variants": [
+      {
+        "id": "ls-n1",
+        "label": "Natural 1",
+        "swatch": "#ecd3b8",
+        "stock": 10
+      },
+      {
+        "id": "ls-n2",
+        "label": "Natural 2",
+        "swatch": "#d9b392",
+        "stock": 10
+      },
+      {
+        "id": "ls-n3",
+        "label": "Natural 3",
+        "swatch": "#c08f69",
+        "stock": 4
+      }
+    ]
+  },
+  {
+    "images": 2,
+    "rating": null,
+    "reviewCount": 0,
+    "sold": 190,
+    "featured": false,
+    "isNew": false,
+    "ingredients": "",
+    "howTo": "",
+    "benefits": [],
+    "skinTypes": [
+      "Dry",
+      "Normal"
+    ],
+    "concerns": [
+      "dry",
+      "sensitive"
+    ],
+    "specs": {
+      "Size": "50 ml"
+    },
+    "placeholder": true,
+    "slug": "hydra-moisturizer",
+    "name": "4 AURA Hydra Moisturizer",
+    "category": "skincare",
+    "type": "Moisturiser",
+    "price": 2999,
+    "compare": 3999,
+    "kind": "jar",
+    "tone": "#e8d3bc",
+    "short": "Everyday hydrating cream.",
+    "description": "Placeholder description. Replace with the real product copy.",
+    "variants": [
+      {
+        "id": "hm-50",
+        "label": "50 ml",
+        "swatch": null,
+        "stock": 25
+      }
+    ]
+  },
+  {
+    "images": 2,
+    "rating": null,
+    "reviewCount": 0,
+    "sold": 170,
+    "featured": false,
+    "isNew": false,
+    "ingredients": "",
+    "howTo": "",
+    "benefits": [],
+    "skinTypes": [],
+    "concerns": [],
+    "specs": {},
+    "placeholder": true,
+    "slug": "eyeshadow-palette",
+    "name": "4 AURA Eyeshadow Palette",
+    "category": "eyes",
+    "type": "Palette",
+    "price": 3399,
+    "compare": 3999,
+    "kind": "palette",
+    "tone": "#a46f64",
+    "short": "Everyday warm-tone palette.",
+    "description": "Placeholder description. Replace with the real product copy.",
+    "variants": [
+      {
+        "id": "ep-w",
+        "label": "Warm",
+        "swatch": "#a46f64",
+        "stock": 13
+      }
+    ]
+  },
+  {
+    "images": 2,
+    "rating": null,
+    "reviewCount": 0,
+    "sold": 45,
+    "featured": false,
+    "isNew": false,
+    "ingredients": "",
+    "howTo": "",
+    "benefits": [],
+    "skinTypes": [],
+    "concerns": [],
+    "specs": {
+      "Size": "250 ml"
+    },
+    "placeholder": true,
+    "slug": "silk-body-lotion",
+    "name": "4 AURA Silk Body Lotion",
+    "category": "body-care",
+    "type": "Body Lotion",
+    "price": 1899,
+    "compare": null,
+    "kind": "pump",
+    "tone": "#f0e2d2",
+    "short": "Soft daily body lotion.",
+    "description": "Placeholder description. Replace with the real product copy.",
+    "variants": [
+      {
+        "id": "sb-250",
+        "label": "250 ml",
+        "swatch": null,
+        "stock": 30
+      }
+    ]
+  },
+  {
+    "images": 2,
+    "rating": null,
+    "reviewCount": 0,
+    "sold": 130,
+    "featured": false,
+    "isNew": false,
+    "ingredients": "",
+    "howTo": "",
+    "benefits": [],
+    "skinTypes": [],
+    "concerns": [],
+    "specs": {},
+    "placeholder": true,
+    "slug": "volume-mascara",
+    "name": "4 AURA Volume Mascara",
+    "category": "eyes",
+    "type": "Mascara",
+    "price": 1799,
+    "compare": null,
+    "kind": "tube",
+    "tone": "#3a2e2a",
+    "short": "Defining black mascara.",
+    "description": "Placeholder description. Replace with the real product copy.",
+    "variants": [
+      {
+        "id": "vo-bk",
+        "label": "Black",
+        "swatch": "#1f1a18",
+        "stock": 22
+      }
+    ]
+  },
+  {
+    "images": 2,
+    "rating": null,
+    "reviewCount": 0,
+    "sold": 75,
+    "featured": false,
+    "isNew": false,
+    "ingredients": "",
+    "howTo": "",
+    "benefits": [],
+    "skinTypes": [],
+    "concerns": [],
+    "specs": {},
+    "placeholder": true,
+    "slug": "setting-powder",
+    "name": "4 AURA Compact Powder",
+    "category": "face",
+    "type": "Powder",
+    "price": 2199,
+    "compare": 2599,
+    "kind": "compact",
+    "tone": "#6a4636",
+    "short": "Pressed powder compact.",
+    "description": "Placeholder description. Replace with the real product copy.",
+    "variants": [
+      {
+        "id": "cp-l",
+        "label": "Light",
+        "swatch": "#e5c9aa",
+        "stock": 9
+      },
+      {
+        "id": "cp-m",
+        "label": "Medium",
+        "swatch": "#cfa782",
+        "stock": 7
+      }
+    ]
+  },
+  {
+    "images": 2,
+    "rating": null,
+    "reviewCount": 0,
+    "sold": 20,
+    "featured": false,
+    "isNew": true,
+    "ingredients": "",
+    "howTo": "",
+    "benefits": [],
+    "skinTypes": [
+      "All skin types"
+    ],
+    "concerns": [
+      "sun-protection"
+    ],
+    "specs": {},
+    "placeholder": true,
+    "slug": "sun-shield",
+    "name": "4 AURA Daily Sun Shield",
+    "category": "skincare",
+    "type": "Sunscreen",
+    "price": 2599,
+    "compare": null,
+    "kind": "tube",
+    "tone": "#f3e3b8",
+    "short": "Daily sunscreen.",
+    "description": "Placeholder description. Replace with the real product copy.",
+    "variants": [
+      {
+        "id": "ss-50",
+        "label": "50 ml",
+        "swatch": null,
+        "stock": 16
+      }
+    ]
+  }
+]

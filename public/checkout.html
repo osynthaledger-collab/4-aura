@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Checkout | 4 AURA COSMATICE</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/css/main.css">
+</head>
+<body>
+<main class="wrap">
+  <div class="page-h"><h1>Checkout</h1><p>Guest checkout. No account needed.</p></div>
+  <div id="done" hidden></div>
+  <div class="co" id="co">
+    <form id="f" novalidate class="box" style="padding:20px" aria-label="Delivery details">
+      <div id="top" class="alert err" role="alert" hidden></div>
+      <h2 style="font-size:1.4rem;margin-bottom:14px">Delivery details</h2>
+      <div class="fld"><label for="name">Full name</label><input id="name" name="name" autocomplete="name" required><div class="e" data-e="name"></div></div>
+      <div class="two"><div class="fld"><label for="phone">Mobile number</label><input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="03XX XXXXXXX" required><div class="e" data-e="phone"></div></div>
+      <div class="fld"><label for="email">Email (optional)</label><input id="email" name="email" type="email" autocomplete="email"><div class="e" data-e="email"></div></div></div>
+      <div class="two"><div class="fld"><label for="province">Province</label><select id="province" name="province" autocomplete="address-level1" required><option value="">Select province</option></select><div class="e" data-e="province"></div></div>
+      <div class="fld"><label for="city">City</label><input id="city" name="city" autocomplete="address-level2" required><div class="e" data-e="city"></div></div></div>
+      <div class="fld"><label for="address">Complete delivery address</label><textarea id="address" name="address" autocomplete="street-address" required></textarea><div class="e" data-e="address"></div></div>
+      <div class="fld"><label for="notes">Delivery instructions (optional)</label><input id="notes" name="notes"></div>
+      <h2 style="font-size:1.4rem;margin:22px 0 12px">Payment</h2><div id="pays"></div><div class="e" style="color:var(--err);font-size:.78rem" data-e="payment"></div>
+      <button class="btn block" id="place" style="margin-top:14px">Place order</button>
+    </form>
+    <aside class="box sum" id="sum" aria-live="polite"></aside>
+  </div>
+</main>
+<script src="/js/app.js" defer></script>
+<script src="/js/checkout.js" defer></script>
+</body>
+</html>

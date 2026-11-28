@@ -1,0 +1,38 @@
+[
+  {
+    "slug": "makeup",
+    "name": "Makeup",
+    "parent": null,
+    "tone": "#d9b3a6"
+  },
+  {
+    "slug": "skincare",
+    "name": "Skincare",
+    "parent": null,
+    "tone": "#e6cfae"
+  },
+  {
+    "slug": "face",
+    "name": "Face",
+    "parent": "makeup",
+    "tone": "#e0bfa8"
+  },
+  {
+    "slug": "eyes",
+    "name": "Eyes",
+    "parent": "makeup",
+    "tone": "#c9a58f"
+  },
+  {
+    "slug": "lips",
+    "name": "Lips",
+    "parent": "makeup",
+    "tone": "#c98b87"
+  },
+  {
+    "slug": "body-care",
+    "name": "Body Care",
+    "parent": null,
+    "tone": "#efe0cf"
+  }
+]
