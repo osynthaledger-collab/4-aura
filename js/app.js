@@ -6,7 +6,7 @@
   const money = (n) => 'Rs. ' + Number(n).toLocaleString('en-PK');
   // ---------- static catalogue (reads data/*.json; no server, no API) ----------
   const cache = {};
-  const loadJSON = (f) => cache[f] || (cache[f] = fetch('data/' + f).then((r) => {
+  const loadJSON = (f) => cache[f] || (cache[f] = fetch('data/' + f + '?v=20261130').then((r) => {
     if (!r.ok) throw new Error('Could not load data/' + f);
     return r.json();
   }).catch((e) => { delete cache[f]; throw e; }));
