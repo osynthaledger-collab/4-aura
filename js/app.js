@@ -293,7 +293,7 @@
       <div class="minor" style="margin-top:14px"><a href="wishlist.html">Wishlist</a><a href="page.html?p=contact">Contact us</a></div></div>`;
     return `<a class="skip" href="#main">Skip to content</a>
       <div class="ann" role="region" aria-label="Announcements">${s.announcements.map((a, i) => `<p class="${i ? '' : 'on'}">${esc(a)}</p>`).join('')}</div>
-      <header class="hdr" id="hdr"><div class="wrap hdr-in">
+      <header class="hdr" id="hdr"><span class="prog" id="prog"></span><div class="wrap hdr-in">
         <button class="ib burger" id="burger" aria-label="Open menu" aria-controls="mnav" aria-expanded="false">${I.menu}</button>
         <a class="logo" href="./" aria-label="4 AURA COSMATICE home">4 AURA<small>COSMATICE</small></a>
         <nav aria-label="Primary"><ul class="nav">${navLinks}</ul></nav>
@@ -316,7 +316,7 @@
       <div><h4>About</h4><ul>${li([['Our Story', 'page.html?p=about'], ['Our Philosophy', 'page.html?p=about#philosophy']])}</ul></div>
       <div><h4>Policies</h4><ul>${li([['Privacy Policy', 'page.html?p=privacy'], ['Terms &amp; Conditions', 'page.html?p=terms'], ['Refund Policy', 'page.html?p=refund']])}</ul></div>
       <div><h4>Connect</h4><ul>${soc.length ? soc.map(([n, h]) => `<li><a href="${esc(h)}" rel="noopener" target="_blank">${n}</a></li>`).join('') : '<li><a href="page.html?p=contact">Contact us</a></li>'}</ul></div>
-      </div><div class="bot"><span>© ${new Date().getFullYear()} 4 AURA COSMATICE. All rights reserved.</span><span>Catalogue showcase. Online ordering is not available.</span></div></div></footer><div id="toastHost"></div>`;
+      </div><div class="bot"><span>© ${new Date().getFullYear()} 4 AURA COSMATICE. All rights reserved.</span><span>Catalogue showcase. Online ordering is not available.</span></div></div><div class="mark" aria-hidden="true">4 AURA</div></div></footer><div id="toastHost"></div>`;
   };
 
   A.init = async () => {
@@ -328,7 +328,9 @@
     A.updateBadges();
     // announcement rotation
     const ps = $$('.ann p'); if (ps.length > 1) { let i = 0; setInterval(() => { ps[i].classList.remove('on'); i = (i + 1) % ps.length; ps[i].classList.add('on'); }, 4500); }
-    const h = $('#hdr'); const onS = () => h.classList.toggle('scrolled', scrollY > 40); onS(); addEventListener('scroll', onS, { passive: true });
+    const h = $('#hdr'), pg = $('#prog');
+    const onS = () => { h.classList.toggle('scrolled', scrollY > 40); const m = document.documentElement.scrollHeight - innerHeight; pg.style.transform = `scaleX(${m > 0 ? Math.min(1, scrollY / m) : 0})`; };
+    onS(); addEventListener('scroll', onS, { passive: true });
     $('#burger').addEventListener('click', () => { open($('#mnav')); $('#burger').setAttribute('aria-expanded', 'true'); });
     $('#cBtn').addEventListener('click', A.openDrawer);
     A.bindLines($('#drawerItems'));

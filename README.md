@@ -59,7 +59,7 @@ All photography is WebP, resized and compressed (the whole `img/` folder is abou
 | Products | `img/products/<slug>-<n>-640.webp` (cards) and `-1200.webp` (gallery) | Square. Listed per product by `photos` and `images` in `data/products.json` |
 
 Products without a `photos` entry still show the SVG placeholder from `img/p/<slug>/`, and the product page labels it as a placeholder.
-Currently these six have no photo yet: `long-stay-foundation`, `hydra-moisturizer`, `silk-body-lotion`, `volume-mascara`, `setting-powder`, `sun-shield`.
+Currently only `silk-body-lotion` has no photo yet (it still shows the SVG placeholder).
 
 To add a photo to one of them: export two square WebP files (`<slug>-0-640.webp` at 640 px and `<slug>-0-1200.webp` at 1200 px) into `img/products/`, then add `"photos": "img/products/<slug>"` and set `"images"` to the number of photos in that product's entry in `data/products.json`.
 

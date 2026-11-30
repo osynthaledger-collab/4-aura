@@ -17,7 +17,7 @@
     "specs": {
       "Size": "30 ml"
     },
-    "placeholder": true,
+    "placeholder": false,
     "slug": "flawless-foundation",
     "name": "4 AURA Flawless Foundation",
     "category": "face",
@@ -27,7 +27,7 @@
     "kind": "bottle",
     "tone": "#d8b08c",
     "short": "Buildable-coverage liquid foundation.",
-    "description": "Placeholder description. Replace with the real product copy.",
+    "description": "A buildable-coverage liquid foundation that glides on for a smooth, natural-looking base. Choose from four shades, Ivory to Honey.",
     "variants": [
       {
         "id": "fl-110",
@@ -71,7 +71,7 @@
     "specs": {
       "Pans": "12"
     },
-    "placeholder": true,
+    "placeholder": false,
     "slug": "nude-palette",
     "name": "4 AURA Nude Eyeshadow Palette",
     "category": "eyes",
@@ -81,7 +81,7 @@
     "kind": "palette",
     "tone": "#b98672",
     "short": "12-pan neutral eyeshadow palette.",
-    "description": "Placeholder description. Replace with the real product copy.",
+    "description": "Twelve neutral shades curated into one easy palette, for soft everyday looks and deeper evening definition.",
     "variants": [
       {
         "id": "np-1",
@@ -105,7 +105,7 @@
     "skinTypes": [],
     "concerns": [],
     "specs": {},
-    "placeholder": true,
+    "placeholder": false,
     "slug": "matte-lipstick",
     "name": "4 AURA Matte Lipstick",
     "category": "lips",
@@ -115,7 +115,7 @@
     "kind": "lipstick",
     "tone": "#a8505a",
     "short": "Comfortable matte lip colour.",
-    "description": "Placeholder description. Replace with the real product copy.",
+    "description": "A comfortable matte lip colour in three wearable shades: Rose Petal, Brick and Soft Nude.",
     "variants": [
       {
         "id": "ml-rose",
@@ -158,7 +158,7 @@
     "specs": {
       "Size": "30 ml"
     },
-    "placeholder": true,
+    "placeholder": false,
     "slug": "glow-serum",
     "name": "4 AURA Glow Serum",
     "category": "skincare",
@@ -168,7 +168,7 @@
     "kind": "dropper",
     "tone": "#d9a95f",
     "short": "Lightweight daily serum.",
-    "description": "Placeholder description. Replace with the real product copy.",
+    "description": "A lightweight daily serum in a 30 ml dropper bottle, made to slip easily into your morning and evening routine.",
     "variants": [
       {
         "id": "gs-30",
@@ -192,7 +192,7 @@
     "skinTypes": [],
     "concerns": [],
     "specs": {},
-    "placeholder": true,
+    "placeholder": false,
     "slug": "velvet-matte-lipstick",
     "name": "4 AURA Velvet Matte Lipstick",
     "category": "lips",
@@ -202,7 +202,7 @@
     "kind": "lipstick",
     "tone": "#c4687a",
     "short": "Velvet-finish matte lipstick.",
-    "description": "Placeholder description. Replace with the real product copy.",
+    "description": "A velvet-finish matte lipstick in two statement shades, Berry Pink and Classic Red.",
     "variants": [
       {
         "id": "vm-pink",
@@ -220,7 +220,7 @@
     "photos": "img/products/velvet-matte-lipstick"
   },
   {
-    "images": 2,
+    "images": 1,
     "rating": null,
     "reviewCount": 0,
     "sold": 280,
@@ -234,7 +234,7 @@
     "specs": {
       "Size": "30 ml"
     },
-    "placeholder": true,
+    "placeholder": false,
     "slug": "long-stay-foundation",
     "name": "4 AURA Long Stay Foundation",
     "category": "face",
@@ -244,7 +244,7 @@
     "kind": "bottle",
     "tone": "#c99f7b",
     "short": "Long-wear liquid foundation.",
-    "description": "Placeholder description. Replace with the real product copy.",
+    "description": "A long-wear liquid foundation in three natural shades, made for a base that keeps its finish through the day.",
     "variants": [
       {
         "id": "ls-n1",
@@ -264,10 +264,11 @@
         "swatch": "#c08f69",
         "stock": 4
       }
-    ]
+    ],
+    "photos": "img/products/long-stay-foundation"
   },
   {
-    "images": 2,
+    "images": 1,
     "rating": null,
     "reviewCount": 0,
     "sold": 190,
@@ -287,7 +288,7 @@
     "specs": {
       "Size": "50 ml"
     },
-    "placeholder": true,
+    "placeholder": false,
     "slug": "hydra-moisturizer",
     "name": "4 AURA Hydra Moisturizer",
     "category": "skincare",
@@ -297,7 +298,7 @@
     "kind": "jar",
     "tone": "#e8d3bc",
     "short": "Everyday hydrating cream.",
-    "description": "Placeholder description. Replace with the real product copy.",
+    "description": "An everyday hydrating cream in a 50 ml jar, suited to dry and normal skin.",
     "variants": [
       {
         "id": "hm-50",
@@ -305,7 +306,8 @@
         "swatch": null,
         "stock": 25
       }
-    ]
+    ],
+    "photos": "img/products/hydra-moisturizer"
   },
   {
     "images": 1,
@@ -320,7 +322,7 @@
     "skinTypes": [],
     "concerns": [],
     "specs": {},
-    "placeholder": true,
+    "placeholder": false,
     "slug": "eyeshadow-palette",
     "name": "4 AURA Eyeshadow Palette",
     "category": "eyes",
@@ -330,7 +332,7 @@
     "kind": "palette",
     "tone": "#a46f64",
     "short": "Everyday warm-tone palette.",
-    "description": "Placeholder description. Replace with the real product copy.",
+    "description": "An everyday warm-tone eyeshadow palette for effortless day-to-night eye looks.",
     "variants": [
       {
         "id": "ep-w",
@@ -366,7 +368,7 @@
     "kind": "pump",
     "tone": "#f0e2d2",
     "short": "Soft daily body lotion.",
-    "description": "Placeholder description. Replace with the real product copy.",
+    "description": "A soft daily body lotion in a 250 ml pump bottle, for smooth, comfortable skin.",
     "variants": [
       {
         "id": "sb-250",
@@ -377,7 +379,7 @@
     ]
   },
   {
-    "images": 2,
+    "images": 1,
     "rating": null,
     "reviewCount": 0,
     "sold": 130,
@@ -389,7 +391,7 @@
     "skinTypes": [],
     "concerns": [],
     "specs": {},
-    "placeholder": true,
+    "placeholder": false,
     "slug": "volume-mascara",
     "name": "4 AURA Volume Mascara",
     "category": "eyes",
@@ -399,7 +401,7 @@
     "kind": "tube",
     "tone": "#3a2e2a",
     "short": "Defining black mascara.",
-    "description": "Placeholder description. Replace with the real product copy.",
+    "description": "A defining black mascara with a curved wand, made to lift and separate lashes.",
     "variants": [
       {
         "id": "vo-bk",
@@ -407,10 +409,11 @@
         "swatch": "#1f1a18",
         "stock": 22
       }
-    ]
+    ],
+    "photos": "img/products/volume-mascara"
   },
   {
-    "images": 2,
+    "images": 1,
     "rating": null,
     "reviewCount": 0,
     "sold": 75,
@@ -422,7 +425,7 @@
     "skinTypes": [],
     "concerns": [],
     "specs": {},
-    "placeholder": true,
+    "placeholder": false,
     "slug": "setting-powder",
     "name": "4 AURA Compact Powder",
     "category": "face",
@@ -432,7 +435,7 @@
     "kind": "compact",
     "tone": "#6a4636",
     "short": "Pressed powder compact.",
-    "description": "Placeholder description. Replace with the real product copy.",
+    "description": "A pressed powder compact in Light and Medium, to finish your look in one soft sweep.",
     "variants": [
       {
         "id": "cp-l",
@@ -446,10 +449,11 @@
         "swatch": "#cfa782",
         "stock": 7
       }
-    ]
+    ],
+    "photos": "img/products/setting-powder"
   },
   {
-    "images": 2,
+    "images": 1,
     "rating": null,
     "reviewCount": 0,
     "sold": 20,
@@ -465,7 +469,7 @@
       "sun-protection"
     ],
     "specs": {},
-    "placeholder": true,
+    "placeholder": false,
     "slug": "sun-shield",
     "name": "4 AURA Daily Sun Shield",
     "category": "skincare",
@@ -475,7 +479,7 @@
     "kind": "tube",
     "tone": "#f3e3b8",
     "short": "Daily sunscreen.",
-    "description": "Placeholder description. Replace with the real product copy.",
+    "description": "A daily sunscreen for all skin types, in an easy-to-carry 50 ml tube.",
     "variants": [
       {
         "id": "ss-50",
@@ -483,6 +487,7 @@
         "swatch": null,
         "stock": 16
       }
-    ]
+    ],
+    "photos": "img/products/sun-shield"
   }
 ]

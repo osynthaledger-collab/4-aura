@@ -46,5 +46,13 @@ document.addEventListener('aura:ready', async () => {
     else $('#concernSec').hidden = true;
     reveal();
   } catch { $('#newRail').innerHTML = '<div class="alert err">We could not load products. Please refresh.</div>'; }
+  // customer reviews: shown only when real, approved reviews exist in data/reviews.json
+  try {
+    const rs = (await (await fetch('data/reviews.json')).json()).filter((r) => r.approved).slice(0, 6);
+    if (rs.length) {
+      $('#revs').innerHTML = rs.map((r) => `<figure class="rev" style="margin:0"><div class="stars" aria-label="Rated ${esc(r.rating)} out of 5">${'★'.repeat(Math.round(r.rating || 5))}</div><p>${esc(r.text)}</p><small>${esc(r.name)}</small></figure>`).join('');
+      $('#revSec').hidden = false;
+    }
+  } catch {}
   reveal();
 });
