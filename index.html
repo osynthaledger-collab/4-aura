@@ -11,27 +11,25 @@
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#211D1B">
 <link rel="icon" href="data:,">
+<link rel="preload" as="image" href="img/hero/hero-desktop.webp" media="(min-width:701px)" fetchpriority="high">
+<link rel="preload" as="image" href="img/hero/hero-mobile.webp" media="(max-width:700px)" fetchpriority="high">
 <link rel="stylesheet" href="css/main.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"4 AURA COSMATICE"}</script>
 </head>
 <body>
 <main>
   <section class="hero" aria-label="Featured campaign">
-    <div class="hero-art" aria-hidden="true">
-      <svg viewBox="0 0 520 560" preserveAspectRatio="xMaxYMax meet">
-        <ellipse cx="300" cy="530" rx="220" ry="22" fill="#000" opacity=".1"/>
-        <rect x="340" y="120" width="70" height="40" rx="6" fill="#2b2320"/><rect x="326" y="160" width="98" height="360" rx="18" fill="#d8b08c"/><rect x="326" y="160" width="24" height="360" rx="12" fill="#fff" opacity=".2"/>
-        <rect x="190" y="330" width="62" height="190" rx="6" fill="#2b2320"/><rect x="196" y="240" width="50" height="90" rx="4" fill="#a8505a"/><path d="M196 240h50l-12-40q-13-10-26 0z" fill="#a8505a"/>
-        <circle cx="262" cy="470" r="48" fill="#2b2320"/><circle cx="262" cy="470" r="36" fill="#7a4a3d"/>
-      </svg>
+    <div class="hero-art">
+      <picture>
+        <source media="(max-width:700px)" srcset="img/hero/hero-mobile.webp" width="900" height="1125">
+        <img src="img/hero/hero-desktop.webp" width="1774" height="887" alt="Model with glowing skin and a crystal earring on champagne silk" fetchpriority="high" decoding="async">
+      </picture>
     </div>
     <div class="hero-in">
-      <span class="eyebrow">New season</span>
-      <h1>Beauty, beyond ordinary.</h1>
+      <div class="hero-t"><span class="eyebrow">New season</span><h1>Beauty, <em>beyond ordinary.</em></h1></div>
       <p class="lead">Discover your next beauty essential with 4 AURA.</p>
       <div class="cta"><a class="btn" href="shop.html">Explore collection</a><a class="btn ghost" href="shop.html?flag=new">Shop new arrivals</a></div>
     </div>
-    <span class="ph-note">Placeholder artwork — replace with campaign photography</span>
   </section>
 
   <div class="trust"><ul>
@@ -47,19 +45,19 @@
   </div></section>
 
   <section class="sec" style="padding-top:0"><div class="wrap">
-    <div class="sec-row rv"><div><span class="eyebrow">Just landed</span><h2>New arrivals</h2><p style="color:var(--ink-2);margin:8px 0 0">Be the first to experience our latest collection.</p></div><a class="link" href="shop.html?flag=new">View all</a></div>
-    <div class="rail rv" id="newRail" aria-label="New arrivals"></div>
+    <div class="rv" id="newBanner"></div>
+    <div class="rail rv" id="newRail" aria-label="New arrivals" style="margin-top:20px"></div>
   </div></section>
 
-  <section class="promo" id="promo" hidden><span class="eyebrow" style="color:#f1d9d2">Special offer</span><h2 id="promoH"></h2><p>Glow more. Pay less.</p><a class="btn light" href="shop.html?flag=sale">Shop the sale</a></section>
+  <section class="sec" id="promo" hidden style="padding-block:0"><div class="wrap"><div class="rv" id="saleBanner"></div></div></section>
 
   <section class="sec"><div class="wrap">
-    <div class="sec-row rv"><div><span class="eyebrow">Most loved</span><h2>Best sellers</h2></div><a class="link" href="shop.html?flag=best">View all</a></div>
-    <div class="grid g4 rv" id="best"></div>
+    <div class="rv" id="bestBanner"></div>
+    <div class="grid g4 rv" id="best" style="margin-top:20px"></div>
   </div></section>
 
   <section class="split" aria-label="Campaign">
-    <div class="art"><svg viewBox="0 0 600 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect x="70" y="260" width="460" height="40" rx="6" fill="#fff" opacity=".35"/><rect x="170" y="120" width="70" height="140" rx="14" fill="#d9a95f"/><rect x="260" y="150" width="130" height="110" rx="14" fill="#e8d3bc"/><rect x="260" y="130" width="130" height="30" rx="8" fill="#c5a879"/><rect x="410" y="90" width="64" height="170" rx="14" fill="#c99f7b"/></svg></div>
+    <div class="art"><img src="img/banners/story-1000.webp" srcset="img/banners/story-1000.webp 1000w, img/banners/story-1600.webp 1600w" sizes="(max-width:850px) 100vw, 56vw" width="1536" height="1024" alt="Woman holding a pink rose" loading="lazy" decoding="async"></div>
     <div class="txt"><span class="eyebrow">Our story</span><h2>The essence of 4 AURA</h2>
       <p>Placeholder copy: replace with the brand story. Beauty is a feeling, a confidence, a little more you.</p><a class="btn ghost" href="page.html?p=about">Discover our story</a></div>
   </section>

@@ -53,7 +53,8 @@
         "swatch": "#b98660",
         "stock": 5
       }
-    ]
+    ],
+    "photos": "img/products/flawless-foundation"
   },
   {
     "images": 2,
@@ -88,7 +89,8 @@
         "swatch": "#c49a84",
         "stock": 20
       }
-    ]
+    ],
+    "photos": "img/products/nude-palette"
   },
   {
     "images": 2,
@@ -133,7 +135,8 @@
         "swatch": "#c4938a",
         "stock": 11
       }
-    ]
+    ],
+    "photos": "img/products/matte-lipstick"
   },
   {
     "images": 2,
@@ -173,7 +176,8 @@
         "swatch": null,
         "stock": 14
       }
-    ]
+    ],
+    "photos": "img/products/glow-serum"
   },
   {
     "images": 2,
@@ -212,7 +216,8 @@
         "swatch": "#a3262f",
         "stock": 6
       }
-    ]
+    ],
+    "photos": "img/products/velvet-matte-lipstick"
   },
   {
     "images": 2,
@@ -303,7 +308,7 @@
     ]
   },
   {
-    "images": 2,
+    "images": 1,
     "rating": null,
     "reviewCount": 0,
     "sold": 170,
@@ -333,7 +338,8 @@
         "swatch": "#a46f64",
         "stock": 13
       }
-    ]
+    ],
+    "photos": "img/products/eyeshadow-palette"
   },
   {
     "images": 2,

@@ -86,6 +86,10 @@
 
   const A = window.A = { $, $$, esc, money, catalog, store, I, settings: null, cats: [] };
 
+  // Product image URL. Products with real photos list a `photos` base path in data/products.json
+  // (files: <photos>-<n>-640.webp for cards, <photos>-<n>-1200.webp for the gallery). Others keep the SVG placeholder.
+  A.img = (p, i = 0, big = false) => p.photos ? `${p.photos}-${i}-${big ? 1200 : 640}.webp` : `img/p/${p.slug}/${i}.svg`;
+
   // ---------- toast ----------
   let tt;
   A.toast = (m) => {
@@ -144,7 +148,7 @@
 
   const lineHTML = (l, compact) => `
     <div class="li" data-s="${esc(l.slug)}" data-v="${esc(l.variant)}">
-      <a href="product.html?p=${esc(l.slug)}"><img src="img/p/${esc(l.slug)}/0.svg" width="76" height="96" alt="${esc(l.p.name)}" loading="lazy"></a>
+      <a href="product.html?p=${esc(l.slug)}"><img src="${esc(A.img(l.p, 0))}" width="76" height="96" alt="${esc(l.p.name)}" loading="lazy" style="object-fit:cover"></a>
       <div><h3><a href="product.html?p=${esc(l.slug)}">${esc(l.p.name)}</a></h3>
         <div class="v">${esc(l.v.label)} · ${money(l.p.price)}</div>
         <div class="r"><div class="qty" role="group" aria-label="Quantity">
@@ -223,7 +227,7 @@
         $('#soRes').innerHTML = `<div class="none"><h3>No results for “${esc(q)}”</h3><p style="color:var(--ink-2)">Check the spelling or try a broader term.</p><a class="btn ghost" href="shop.html">Browse all products</a></div>`; return;
       }
       $('#soRes').innerHTML = (d.categories.length ? `<h3>Categories</h3><div class="chips">${d.categories.map((c) => `<a class="chip" href="shop.html?c=${esc(c.slug)}">${esc(c.name)}</a>`).join('')}</div>` : '') +
-        (d.products.length ? `<h3>Products</h3>${d.products.map((p) => `<a class="sr-item" href="product.html?p=${esc(p.slug)}"><img src="img/p/${esc(p.slug)}/0.svg" alt="" width="64" height="64"><span>${esc(p.name)}<br><small>${money(p.price)}</small></span></a>`).join('')}<p style="margin-top:16px"><a class="link" href="shop.html?q=${encodeURIComponent(q)}">See all results</a></p>` : '');
+        (d.products.length ? `<h3>Products</h3>${d.products.map((p) => `<a class="sr-item" href="product.html?p=${esc(p.slug)}"><img src="${esc(A.img(p, 0))}" alt="" width="64" height="64" style="object-fit:cover"><span>${esc(p.name)}<br><small>${money(p.price)}</small></span></a>`).join('')}<p style="margin-top:16px"><a class="link" href="shop.html?q=${encodeURIComponent(q)}">See all results</a></p>` : '');
     } catch { $('#soRes').innerHTML = '<div class="alert err">Search is unavailable right now.</div>'; }
   };
   A.openSearch = () => { closeAll(); const s = $('#so'); s.classList.add('on'); document.body.style.overflow = 'hidden'; defaultSearch(); setTimeout(() => $('#soIn').focus(), 80); };
@@ -232,11 +236,11 @@
   const stars = (r, n) => r ? `<div class="stars" aria-label="Rated ${r} out of 5">${'★'.repeat(Math.round(r))}${'☆'.repeat(5 - Math.round(r))}<small>(${n})</small></div>` : '';
   A.card = (p, opts = {}) => {
     const sw = p.variants.filter((v) => v.swatch);
-    const img2 = p.images > 1 ? `<img src="img/p/${esc(p.slug)}/1.svg" alt="" loading="lazy" width="400" height="400">` : '';
+    const img2 = p.images > 1 ? `<img src="${esc(A.img(p, 1))}" alt="" loading="lazy" decoding="async" width="640" height="640">` : '';
     const one = p.variants.filter((v) => v.stock > 0);
     return `<article class="card" data-slug="${esc(p.slug)}"><div class="im">
       ${p.isNew && !opts.noNew ? '<span class="tag">NEW</span>' : ''}${p.discount ? `<span class="tag sale">-${p.discount}%</span>` : ''}${!p.inStock ? '<span class="tag so">SOLD OUT</span>' : ''}
-      <a href="product.html?p=${esc(p.slug)}" tabindex="-1" aria-hidden="true"><img src="img/p/${esc(p.slug)}/0.svg" alt="${esc(p.name)}" ${opts.eager ? '' : 'loading="lazy"'} width="400" height="400">${img2}</a>
+      <a href="product.html?p=${esc(p.slug)}" tabindex="-1" aria-hidden="true"><img src="${esc(A.img(p, 0))}" alt="${esc(p.name)}" ${opts.eager ? '' : 'loading="lazy"'} decoding="async" width="640" height="640">${img2}</a>
       <button class="wl" data-wl="${esc(p.slug)}" aria-pressed="${A.wish.has(p.slug)}" aria-label="Add ${esc(p.name)} to wishlist">${I.heart}</button>
       ${p.inStock ? `<button class="quick" data-quick="${esc(p.slug)}">${one.length === 1 && p.variants.length === 1 ? 'Quick add' : 'Choose options'}</button>` : ''}
     </div><div class="meta"><span class="cat-l">${esc(p.type)}</span><h3><a href="product.html?p=${esc(p.slug)}">${esc(p.name)}</a></h3>
@@ -343,7 +347,7 @@
       $$('[data-feat]').forEach((el) => {
         const c = el.dataset.feat; const kids = A.cats.filter((x) => x.parent === c).map((x) => x.slug);
         const p = items.find((x) => (x.category === c || kids.includes(x.category)) && x.isNew) || items.find((x) => x.category === c || kids.includes(x.category));
-        if (p) el.insertAdjacentHTML('beforeend', `<a href="product.html?p=${esc(p.slug)}"><img src="img/p/${esc(p.slug)}/0.svg" alt="" width="190" height="190" loading="lazy">${esc(p.name)}<br><small>${money(p.price)}</small></a>`);
+        if (p) el.insertAdjacentHTML('beforeend', `<a href="product.html?p=${esc(p.slug)}"><img src="${esc(A.img(p, 0))}" alt="" width="190" height="190" loading="lazy">${esc(p.name)}<br><small>${money(p.price)}</small></a>`);
       });
     }).catch(() => {});
     A.reveal();

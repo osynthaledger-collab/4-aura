@@ -34,7 +34,7 @@ Opening `index.html` by double-clicking it (a `file://` address) will **not** lo
 | Categories | `data/categories.json` |
 | Announcement bar, free-shipping threshold, contact details, social links | `data/settings.json` |
 | Reviews (shown on product pages when `approved: true`) | `data/reviews.json` |
-| Product images | `img/p/<slug>/0.svg`, `1.svg`. Replace with real photos and change the extension in `js/app.js` and `js/product.js` if you use `.jpg` |
+| Product photos | see "Images" below |
 | Styling | `css/main.css` |
 
 Edit, commit and push; GitHub Pages republishes automatically.
@@ -45,6 +45,25 @@ There are no live stock counts, because a static site cannot update them.
 Contact details: if you fill in `contact.whatsapp` (a `https://wa.me/...` link) or `contact.email`, the bag shows
 a "Send enquiry" button that opens WhatsApp or the email app with the bag contents pre-filled for the visitor to send.
 Nothing is sent or stored by the website.
+
+## Images
+
+All photography is WebP, resized and compressed (the whole `img/` folder is about 2.5 MB). Nothing in it contains text, so headlines, buttons and prices stay sharp and editable in HTML.
+
+| Where | Files | Notes |
+|---|---|---|
+| Hero | `img/hero/hero-desktop.webp` (wide), `hero-mobile.webp` (portrait) | Chosen per screen size with `<picture>`; the headline sits on the empty silk |
+| Category cards | `img/categories/<category-slug>.webp` | 4:5 portrait, 480x600 |
+| Banners (new arrivals, sale, best sellers, collections, story) | `img/banners/<name>-1000.webp` and `-1600.webp` | Wide photo on the right; on phones the banner stacks (photo above, text below). Keep the left 40% of any replacement photo empty |
+| Skin concerns | `img/concerns/<name>.webp` | Square, shown in a circle |
+| Products | `img/products/<slug>-<n>-640.webp` (cards) and `-1200.webp` (gallery) | Square. Listed per product by `photos` and `images` in `data/products.json` |
+
+Products without a `photos` entry still show the SVG placeholder from `img/p/<slug>/`, and the product page labels it as a placeholder.
+Currently these six have no photo yet: `long-stay-foundation`, `hydra-moisturizer`, `silk-body-lotion`, `volume-mascara`, `setting-powder`, `sun-shield`.
+
+To add a photo to one of them: export two square WebP files (`<slug>-0-640.webp` at 640 px and `<slug>-0-1200.webp` at 1200 px) into `img/products/`, then add `"photos": "img/products/<slug>"` and set `"images"` to the number of photos in that product's entry in `data/products.json`.
+
+The current photos are AI-generated. Packaging in them is generic with blank labels, so they do not show the exact items you sell. Replace them with your real product photography before selling real products.
 
 ## What this site does and does not do
 

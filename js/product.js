@@ -10,20 +10,21 @@ document.addEventListener('aura:ready', async () => {
   const cat = cats.find((c) => c.slug === p.category); const parent = cat && cat.parent && cats.find((c) => c.slug === cat.parent);
   $('#crumbs').innerHTML = `<a href="./">Home</a> / <a href="shop.html">Shop</a>${parent ? ` / <a href="shop.html?c=${parent.slug}">${esc(parent.name)}</a>` : ''}${cat ? ` / <a href="shop.html?c=${cat.slug}">${esc(cat.name)}</a>` : ''} / <span aria-current="page">${esc(p.name)}</span>`;
   const ld = { '@context': 'https://schema.org', '@type': 'Product', name: p.name, description: p.short, category: p.type,
+    image: new URL(A.img(p, 0, true), location.href).href,
     offers: { '@type': 'Offer', priceCurrency: 'PKR', price: p.price, availability: p.inStock ? 'https://schema.org/InStock' : 'https://schema.org/OutOfStock' } };
   const sc = document.createElement('script'); sc.type = 'application/ld+json'; sc.textContent = JSON.stringify(ld).replace(/</g, '\\u003c'); document.head.appendChild(sc);
 
   let vid = (p.variants.find((v) => v.stock > 0) || p.variants[0]).id, qty = 1, img = 0;
   const cur = () => p.variants.find((v) => v.id === vid);
-  const imgs = Array.from({ length: p.images }, (_, i) => `img/p/${esc(p.slug)}/${i}.svg`);
+  const imgs = Array.from({ length: p.images }, (_, i) => esc(A.img(p, i, true)));
   const row = (t, body, open) => `<details ${open ? 'open' : ''}><summary>${t}</summary><div class="c">${body}</div></details>`;
   const miss = '<div class="todo">Details for this section have not been added yet.</div>';
   const specs = Object.entries(p.specs || {});
   const render = () => {
     const v = cur(); const sw = p.variants.length > 1 || p.variants[0].swatch;
     root.innerHTML = `<div class="pdp"><div class="gal"><div class="gal-main" id="gm" aria-label="Product image, tap to zoom"><img id="gi" src="${imgs[img]}" alt="${esc(p.name)}, view ${img + 1}" width="800" height="800"></div>
-      ${imgs.length > 1 ? `<div class="thumbs">${imgs.map((s, i) => `<button data-i="${i}" aria-label="Show image ${i + 1}" aria-current="${i === img}"><img src="${s}" alt="" width="68" height="68"></button>`).join('')}</div>` : ''}
-      ${p.placeholder ? '<p class="todo" style="margin-top:10px">Placeholder image. Upload real product photography.</p>' : ''}</div>
+      ${imgs.length > 1 ? `<div class="thumbs">${imgs.map((s, i) => `<button data-i="${i}" aria-label="Show image ${i + 1}" aria-current="${i === img}"><img src="${esc(A.img(p, i))}" alt="" width="68" height="68"></button>`).join('')}</div>` : ''}
+      ${!p.photos ? '<p class="todo" style="margin-top:10px">Placeholder image. Upload real product photography.</p>' : ''}</div>
       <div class="info"><span class="eyebrow">${esc(cat ? cat.name : p.type)}</span><h1>${esc(p.name)}</h1>
         ${p.rating ? `<div class="stars">${'★'.repeat(Math.round(p.rating))}<small>${p.reviewCount} reviews</small></div>` : '<div style="font-size:.8rem;color:var(--ink-2)">No reviews yet</div>'}
         <div class="price"><b>${money(p.price)}</b>${p.compare ? `<s>${money(p.compare)}</s><i>Save ${p.discount}%</i>` : ''}</div>
