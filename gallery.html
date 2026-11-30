@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; base-uri 'self'; form-action 'self'">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Lookbook | 4 AURA COSMATICE</title>
+<meta name="description" content="The 4 AURA COSMATICE lookbook: skincare campaign photography and our signature packaging.">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/cormorant-garamond-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/jost-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/main.css?v=20261130b">
+</head>
+<body>
+<main class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="./">Home</a> / <span aria-current="page">Lookbook</span></nav>
+  <div class="page-h"><span class="eyebrow">Campaign</span><h1>The lookbook</h1><p>Our shelves, styled. Tap any photo to view it full size.</p></div>
+  <div class="mason" id="mason" aria-label="Lookbook photos"></div>
+</main>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+  <button class="lb-x" id="lbX" aria-label="Close">×</button>
+  <button class="lb-n prev" id="lbP" aria-label="Previous photo">‹</button>
+  <figure><img id="lbI" alt=""><figcaption id="lbC"></figcaption></figure>
+  <button class="lb-n next" id="lbN" aria-label="Next photo">›</button>
+</div>
+<script src="js/app.js?v=20261130b" defer></script>
+<script src="js/gallery.js?v=20261130b" defer></script>
+</body>
+</html>

@@ -6,7 +6,7 @@
   const money = (n) => 'Rs. ' + Number(n).toLocaleString('en-PK');
   // ---------- static catalogue (reads data/*.json; no server, no API) ----------
   const cache = {};
-  const loadJSON = (f) => cache[f] || (cache[f] = fetch('data/' + f + '?v=20261130').then((r) => {
+  const loadJSON = (f) => cache[f] || (cache[f] = fetch('data/' + f + '?v=20261130b').then((r) => {
     if (!r.ok) throw new Error('Could not load data/' + f);
     return r.json();
   }).catch((e) => { delete cache[f]; throw e; }));
@@ -285,11 +285,11 @@
     };
     const navLinks = `<li><a href="./"${/(^|\/)(index\.html)?$/.test(location.pathname) ? ' aria-current="page"' : ''}>Home</a></li><li><a href="shop.html">Shop All</a></li>${tops.filter((c) => ['makeup', 'skincare'].includes(c.slug)).map(mega).join('')}
       ${makeup.filter((c) => ['face', 'eyes', 'lips'].includes(c.slug)).map((c) => `<li><a href="shop.html?c=${c.slug}">${esc(c.name)}</a></li>`).join('')}
-      <li><a href="shop.html?flag=new">New Arrivals</a></li><li><a href="shop.html?flag=best">Best Sellers</a></li><li><a href="shop.html?flag=sale">Sale</a></li>`;
+      <li><a href="shop.html?flag=new">New Arrivals</a></li><li><a href="shop.html?flag=best">Best Sellers</a></li><li><a href="shop.html?flag=sale">Sale</a></li><li><a href="gallery.html">Lookbook</a></li>`;
     const mob = `<div class="body"><ul>
       <li><a href="./">Home</a></li><li><a href="shop.html">Shop All</a></li>
       ${tops.map((c) => `<li><a href="shop.html?c=${c.slug}">${esc(c.name)}</a>${kids(c.slug).length ? `<div class="sub">${kids(c.slug).map((k) => `<a href="shop.html?c=${k.slug}">${esc(k.name)}</a>`).join('')}</div>` : ''}</li>`).join('')}
-      <li><a href="shop.html?flag=new">New Arrivals</a></li><li><a href="shop.html?flag=best">Best Sellers</a></li><li><a href="shop.html?flag=sale">Sale</a></li></ul>
+      <li><a href="shop.html?flag=new">New Arrivals</a></li><li><a href="shop.html?flag=best">Best Sellers</a></li><li><a href="shop.html?flag=sale">Sale</a></li><li><a href="gallery.html">Lookbook</a></li></ul>
       <div class="minor" style="margin-top:14px"><a href="wishlist.html">Wishlist</a><a href="page.html?p=contact">Contact us</a></div></div>`;
     return `<a class="skip" href="#main">Skip to content</a>
       <div class="ann" role="region" aria-label="Announcements">${s.announcements.map((a, i) => `<p class="${i ? '' : 'on'}">${esc(a)}</p>`).join('')}</div>
@@ -311,7 +311,7 @@
     const soc = [['Instagram', s.social.instagram], ['Facebook', s.social.facebook], ['WhatsApp', s.social.whatsapp]].filter((x) => x[1]);
     return `<footer class="ftr"><div class="wrap"><div class="cols">
       <div class="brand"><a class="logo" href="./">4 AURA<small>COSMATICE</small></a><p style="max-width:30ch">Beauty. Confidence. You.</p></div>
-      <div><h4>Shop</h4><ul>${li([['Shop All', 'shop.html'], ['Makeup', 'shop.html?c=makeup'], ['Skincare', 'shop.html?c=skincare'], ['New Arrivals', 'shop.html?flag=new'], ['Best Sellers', 'shop.html?flag=best']])}</ul></div>
+      <div><h4>Shop</h4><ul>${li([['Shop All', 'shop.html'], ['Makeup', 'shop.html?c=makeup'], ['Skincare', 'shop.html?c=skincare'], ['New Arrivals', 'shop.html?flag=new'], ['Best Sellers', 'shop.html?flag=best'], ['Lookbook', 'gallery.html']])}</ul></div>
       <div><h4>Customer Care</h4><ul>${li([['Contact Us', 'page.html?p=contact'], ['FAQs', 'page.html?p=faq'], ['Shipping Information', 'page.html?p=shipping'], ['Returns &amp; Exchange', 'page.html?p=returns']])}</ul></div>
       <div><h4>About</h4><ul>${li([['Our Story', 'page.html?p=about'], ['Our Philosophy', 'page.html?p=about#philosophy']])}</ul></div>
       <div><h4>Policies</h4><ul>${li([['Privacy Policy', 'page.html?p=privacy'], ['Terms &amp; Conditions', 'page.html?p=terms'], ['Refund Policy', 'page.html?p=refund']])}</ul></div>

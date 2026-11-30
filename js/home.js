@@ -46,9 +46,16 @@ document.addEventListener('aura:ready', async () => {
     else $('#concernSec').hidden = true;
     reveal();
   } catch { $('#newRail').innerHTML = '<div class="alert err">We could not load products. Please refresh.</div>'; }
+  try {
+    const lk = await (await fetch('data/lookbook.json?v=20261130b')).json();
+    const shots = lk.filter((p) => !p.pack), pk = lk.filter((p) => p.pack);
+    $('#lookRail').innerHTML = shots.slice(0, 10).map((p) => `<a href="gallery.html" class="lk"><img src="img/lookbook/${p.id}-thumb.webp" width="${p.w}" height="${p.h}" alt="${esc(p.alt)}" loading="lazy" decoding="async"></a>`).join('');
+    $('#lookSec').hidden = false;
+    if (pk.length) { $('#packImgs').innerHTML = pk.map((p) => `<img src="img/lookbook/${p.id}-thumb.webp" width="${p.w}" height="${p.h}" alt="${esc(p.alt)}" loading="lazy" decoding="async">`).join(''); $('#packSec').hidden = false; }
+  } catch {}
   // customer reviews: shown only when real, approved reviews exist in data/reviews.json
   try {
-    const rs = (await (await fetch('data/reviews.json?v=20261130')).json()).filter((r) => r.approved).slice(0, 6);
+    const rs = (await (await fetch('data/reviews.json?v=20261130b')).json()).filter((r) => r.approved).slice(0, 6);
     if (rs.length) {
       $('#revs').innerHTML = rs.map((r) => `<figure class="rev" style="margin:0"><div class="stars" aria-label="Rated ${esc(r.rating)} out of 5">${'★'.repeat(Math.round(r.rating || 5))}</div><p>${esc(r.text)}</p><small>${esc(r.name)}</small></figure>`).join('');
       $('#revSec').hidden = false;
